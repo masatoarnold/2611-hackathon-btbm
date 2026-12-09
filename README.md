@@ -2,7 +2,7 @@
 
 **An AI assistant for construction site managers: capture incidents by voice on site, turn them into daily reports and formal notices in the office.**
 
-Built in 24 hours at a hackathon (21–22 Nov 2026) for *Challenge B: AI Site Manager Assistant for Documentation* ([challenge brief](CHALLENGE.md)).
+Built in 24 hours at the [TUM.ai](https://www.tum-ai.com) Construction Hackathon (21–22 Nov 2026) for *Challenge B: AI Site Manager Assistant for Documentation* ([challenge brief](CHALLENGE.md)).
 
 ![The problem: on-site capture and office paperwork don't connect](docs/images/problem.png)
 
